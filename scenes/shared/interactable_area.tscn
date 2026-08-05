@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scenes/shared/interactable_area.gd" id="1"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_interact"]
+radius = 48.0
+
+[node name="InteractArea" type="Area2D"]
+script = ExtResource("1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_interact")
+
+[node name="Hint" type="Label" parent="."]
+visible = false
+offset_left = -50.0
+offset_top = -75.0
+offset_right = 50.0
+offset_bottom = -55.0
+horizontal_alignment = 1
+text = "상호작용 (좌클릭)"

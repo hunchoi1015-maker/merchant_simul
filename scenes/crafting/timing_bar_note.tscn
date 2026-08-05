@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://ycnlb4xqlk33"]
+
+[ext_resource type="Script" uid="uid://cx012ql2q30bp" path="res://scenes/crafting/timing_bar_note.gd" id="1"]
+
+[node name="TimingBarNote" type="Node2D" unique_id=758784882]
+script = ExtResource("1")
+
+[node name="Body" type="ColorRect" parent="." unique_id=1694479901]
+offset_left = -12.0
+offset_top = -40.0
+offset_right = 12.0
+offset_bottom = 40.0
+color = Color(1, 0.8, 0.2, 1)
